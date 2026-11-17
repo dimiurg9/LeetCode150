@@ -37,6 +37,8 @@ def attach_head(head, val):
     new_node = ListNode(val)
     new_node.next = head
     head = new_node
+    return head
+
 
 
 def attach_middle(node, val):
@@ -47,6 +49,7 @@ def attach_middle(node, val):
     node.next = new_node
 
 
+
 def attach_tail(head, val):
     # TODO: walk to the last node, append val there. Return head.
     # Edge: if head is None, return ListNode(val)
@@ -54,29 +57,49 @@ def attach_tail(head, val):
     while curr.next:
         curr = curr.next
     curr.next = ListNode(val)
+    return head
+
+
 
 
 def delete_head(head):
     # TODO: drop the first node, return the new head.
     # Edge: if head is None, return None
     head = head.next
+    return head
 
 
 def delete_after(node):
     # TODO: skip over node.next (delete the box after node). Return nothing.
     # Edge: if node is None or node.next is None, do nothing
+    node.next = node.next.next
     
 
 
 def delete_value(head, target):
     # TODO: delete ALL nodes with val == target. Return (possibly new) head.
     # Hint: use a dummy node so head-deletion needs no special case.
-    pass
+    while head and head.val == target:
+        head = head.next
+
+    curr = head
+    while curr and curr.next:
+        if curr.next.val == target:
+            curr.next = curr.next.next
+        else:
+            curr = curr.next
+
+    return head
+
+
 
 
 def get_value_at(head, index):
     # TODO: walk index steps, return curr.val. Return None if out of range.
-    pass
+    curr = head
+    while curr.next:
+        print(curr.val)
+    
 
 
 # --- driver: sends lists into your methods and prints results ---

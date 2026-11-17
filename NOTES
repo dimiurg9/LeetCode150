@@ -1,3 +1,33 @@
-# Do this for all your practice files at once
-git ls-files '*.py' ':!:*_solution.py' | xargs -I {} git update-index --skip-worktree {}
+# Study Notes
 
+## Current focus
+
+[LeetCode 21 — Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
+
+Practice and reference files are in `linked_list/`.
+
+## Interview approach
+
+- Clarify the input, output, and constraints before coding.
+- Start with a small example and a straightforward solution.
+- Explain the invariant behind the chosen approach.
+- Check boundaries, duplicates, and mutation of input data where relevant.
+- State time and space complexity and discuss alternatives.
+
+## Reusable prompts
+
+- [Generate a practice/reference pair](prompts/generate-problem.md).
+- [Plan a separate QAE, SDET, or AI engineering portfolio](prompts/portfolio-planning.md).
+
+The generation prompt provides two code blocks for manual copying: an unfinished
+practice exercise and an annotated reference solution. It does not create files or
+change progress records unless explicitly requested.
+
+## Progress and repository upkeep
+
+Use the existing progress tracker. The CSV in this repository remains the original
+catalogue and tracking template; no replacement tracker is implemented.
+
+Keep personal scratch notes, private links, credentials, and machine-specific details
+out of public commits. See the [study workflow](docs/study-workflow.md) and
+[publication checklist](docs/publishing-checklist.md) for the short reference guides.

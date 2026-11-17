@@ -35,14 +35,12 @@ class ListNode:
         self.val = val
         self.next = next
 
-
 # ---------------------------------------------------------------------
 # STEP 1: Walk a linked list -> Python list
 # Hint: while head: ... head = head.next
 # ---------------------------------------------------------------------
 def to_list(head):
     pass
-
 
 # ---------------------------------------------------------------------
 # STEP 2: Python list -> linked list
@@ -57,7 +55,6 @@ def build_list(values):
 # ---------------------------------------------------------------------
 def merge_two_lists(list1, list2):
     pass
-
 
 # ===================== STEP 1 TESTS: to_list =====================
 # Nodes are built by hand, so this test does not depend on build_list

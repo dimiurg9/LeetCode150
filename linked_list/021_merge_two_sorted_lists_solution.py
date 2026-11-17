@@ -52,6 +52,12 @@ class ListNode:
         self.val = val
         self.next = next
 
+def to_list(head):
+    out = []
+    while head:
+        out.append(head.val)
+        head = head.next
+    return out
 
 def build_list(values):
     dummy = ListNode()
@@ -60,15 +66,6 @@ def build_list(values):
         cur.next = ListNode(v)
         cur = cur.next
     return dummy.next
-
-
-def to_list(head):
-    out = []
-    while head:
-        out.append(head.val)
-        head = head.next
-    return out
-
 
 # ---------------------------------------------------------------------
 # SOLUTION 1: Iterative with Dummy Node (BEST)
